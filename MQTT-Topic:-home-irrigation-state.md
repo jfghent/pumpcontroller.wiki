@@ -20,3 +20,5 @@
 **WELL_REST** - time out state for letting the well recharge. When the timeout expires this state transitions to INIT.
 
 ![pump_controller_state_diagram](https://github.com/jfghent/pumpcontroller/blob/master/images/pump_controller_state_diagram.png)
+
+[Edit](https://www.draw.io/?title=pump_controller_state_diagram.png&url=https://github.com/jfghent/pumpcontroller/blob/master/images/pump_controller_state_diagram.xml%3Ft%3D0)
