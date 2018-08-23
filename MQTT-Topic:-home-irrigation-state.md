@@ -17,4 +17,6 @@
 
 **WELL_REST_START** - housekeeping and initialization of the WELL_REST.
 
-**WELL_REST** - time out state for letting the well recharge. When the timeout expires this state transitions to INIT.|
+**WELL_REST** - time out state for letting the well recharge. When the timeout expires this state transitions to INIT.
+
+![Alt](images/pump_controller_state_diagram.png)
