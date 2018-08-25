@@ -19,6 +19,8 @@
 
 **WELL_REST** - time out state for letting the well recharge. When the timeout expires this state transitions to INIT.
 
+**ERROR** - virtual state for handling errors. The ERROR state may be entered at anytime from any state. In early build it will be used to log error messages and halt the program to prevent hardware damage.
+
 ![pump_controller_state_diagram](https://github.com/jfghent/pumpcontroller/blob/master/images/pump_controller_state_diagram.png)<p>
 
 [Edit Image](https://draw.io/?title=pump_controller_state_diagram.xml&url=https%3A%2F%2Fraw.githubusercontent.com%2Fjfghent%2Fpumpcontroller%2Fmaster%2Fimages%2Fpump_controller_state_diagram.xml) _Remember to save XML and export as PNG._ 
