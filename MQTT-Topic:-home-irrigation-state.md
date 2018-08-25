@@ -1,3 +1,7 @@
+[Back](https://github.com/jfghent/pumpcontroller/wiki/MQTT-Message-Library)
+
+This message publishes the current state of the pump controller's finite state machine logic. We are archiving the states here as the sole source of documentation for this logic until the wiki is further developed.
+
 ### Payload:
 **NONE** - Placeholder; should never happen.
 
