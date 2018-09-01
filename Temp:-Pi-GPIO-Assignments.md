@@ -1,9 +1,6 @@
 This page is used to track GPIO assignments on the one Raspberry Pi we're using for development. In production where the application may be spread across multiple hardware platforms this will be irrelevant.
 
-
-|Topic|Persistence|QoS|Publisher|Subscriber|
-|---|---|---|---|---|
-
+Note use `gpio readall` at a Raspberry Pi terminal prompt to get the latest version of this table.
 
 |Use    | BCM | wPi |   Name  | Mode | V | Physical|| Physical | V | Mode | Name    | wPi | BCM |Use|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
