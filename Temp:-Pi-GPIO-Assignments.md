@@ -1,7 +1,7 @@
 This page is used to track GPIO assignments on the one Raspberry Pi we're using for development. In production where the application may be spread across multiple hardware platforms this will be irrelevant.
 
 
-` 
+
  +-----+-----+---------+------+---+---Pi 3---+---+------+---------+-----+-----+
  | BCM | wPi |   Name  | Mode | V | Physical | V | Mode | Name    | wPi | BCM |
  +-----+-----+---------+------+---+----++----+---+------+---------+-----+-----+
@@ -28,4 +28,3 @@ This page is used to track GPIO assignments on the one Raspberry Pi we're using 
  +-----+-----+---------+------+---+----++----+---+------+---------+-----+-----+
  | BCM | wPi |   Name  | Mode | V | Physical | V | Mode | Name    | wPi | BCM |
  +-----+-----+---------+------+---+---Pi 3---+---+------+---------+-----+-----+
-`
