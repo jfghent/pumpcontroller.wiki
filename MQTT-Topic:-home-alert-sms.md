@@ -1,0 +1,1 @@
+Sends a payload to the SmsAlerter application which is then sent via the Twilio interface to SMS capable phones.
